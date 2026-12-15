@@ -12,23 +12,47 @@
   const collections = {
     coordination: {
       number: '01', title: 'Project Coordination', label: 'PROJECT COORDINATION',
-      image: 'assets/images/site-story.webp', alt: 'Residential renovation site with framing and a coordinator checking the work',
-      documents: ['Project overview/dashboard', 'Project tracker', 'Project schedule', 'Daily site report', 'Action item register'].map((title) => ({ title, file: null }))
+      image: 'assets/images/site-story.webp', alt: 'Residential renovation site with framing and a coordinator checking the work',      
+documents: [
+  { title: 'Project overview/dashboard', file: 'assets/documents/01_Project_Overview_Dashboard - Working View.pdf' },
+  { title: 'Project tracker', file: 'assets/documents/02_Project_Tracker - Working View.pdf' },
+  { title: 'Project schedule', file: 'assets/documents/03_Project_Schedule - Working View.pdf' },
+  { title: 'Daily site report', file: 'assets/documents/04_Daily_Site_Report.pdf' },
+  { title: 'Action item register', file: 'assets/documents/05_Action_Item_Register - Working View.pdf' }
+]
     },
     procurement: {
       number: '02', title: 'Procurement & Materials', label: 'PROCUREMENT & MATERIALS',
-      image: 'assets/images/procurement-cover.webp', alt: 'Timber, tile and finish samples selected for a renovation',
-      documents: ['Material request', 'Supplier comparison sheet', 'Purchase order', 'Procurement register', 'Material delivery tracker'].map((title) => ({ title, file: null }))
+      image: 'assets/images/procurement-cover.webp', alt: 'Timber, tile and finish samples selected for a renovation',      
+documents: [
+  { title: 'Material request', file: 'assets/documents/06_Material_Request.pdf' },
+  { title: 'Supplier comparison sheet', file: 'assets/documents/07_Supplier_Comparison_Sheet - Working View.pdf' },
+  { title: 'Purchase order', file: 'assets/documents/08_Purchase_Order.pdf' },
+  { title: 'Procurement register', file: 'assets/documents/09_Procurement_Register - Working View.pdf' },
+  { title: 'Material delivery tracker', file: 'assets/documents/10_Material_Delivery_Tracker - Working View.pdf' }
+]
     },
     documentation: {
       number: '03', title: 'Project Documentation', label: 'PROJECT DOCUMENTATION',
       image: 'assets/images/materials-detail.webp', alt: 'Construction plans and tools laid out beside residential renovation work',
-      documents: ['Meeting minutes', 'Email correspondence', 'Document register', 'Coordination records', 'Client progress update email'].map((title) => ({ title, file: null }))
+documents: [
+  { title: 'Meeting minutes', file: 'assets/documents/11_Meeting_Minutes.pdf' },
+  { title: 'Email correspondence', file: 'assets/documents/12_Email_Correspondence.pdf' },
+  { title: 'Document register', file: 'assets/documents/13_Document_Register - Working View.pdf' },
+  { title: 'Coordination records', file: 'assets/documents/14_Coordination_Records.pdf' },
+  { title: 'Client progress update email', file: 'assets/documents/15_Client_Progress_Update_Email.pdf' }
+]
     },
     reporting: {
       number: '04', title: 'Reporting & Administration', label: 'REPORTING & ADMINISTRATION',
       image: 'assets/images/documentation-cover.webp', alt: 'Renovation interior showing work in progress and finished areas',
-      documents: ['Project status report', 'Budget tracker', 'Cost summary', 'Weekly executive briefing', 'Expense report or administrative SOP/checklist'].map((title) => ({ title, file: null }))
+documents: [
+  { title: 'Project status report', file: 'assets/documents/16_Project_Status_Report.pdf' },
+  { title: 'Budget tracker', file: 'assets/documents/17_Budget_Tracker - Working View.pdf' },
+  { title: 'Cost summary', file: 'assets/documents/18_Cost_Summary.pdf' },
+  { title: 'Weekly executive briefing', file: 'assets/documents/19_Weekly_Executive_Briefing.pdf' },
+  { title: 'Expense report or administrative SOP/checklist', file: 'assets/documents/20_Expense_Report_and_Admin_Checklist - Working View.pdf' }
+]
     }
   };
   /* ───────────────────────────────────────────────────────────── */
