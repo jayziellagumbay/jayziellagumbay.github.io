@@ -242,7 +242,11 @@ em { color: var(--teal); }
 .about-text p { margin-bottom: 18px; color: var(--ink); }
 .about-text p:first-child { font: 400 clamp(21px, 1.9vw, 27px)/1.35 var(--serif); color: var(--navy); margin-bottom: 26px; }
 .about-copy .section-link { margin-top: 20px; color: var(--navy); }
-.about-visual { position: relative; padding: 0 0 clamp(70px, 8vw, 120px) clamp(40px, 7vw, 110px); }
+.about-visual {
+  position: relative;
+  min-height: clamp(480px, 48vw, 680px);
+  padding: 0;
+}
 .about-photo { position: relative; z-index: 1; margin: 0; width: 100%; aspect-ratio: 2 / 3; translate: 0 var(--py, 0px); }
 .about-photo .scan, .about-photo .scan-clip { height: 100%; }
 .about-photo img { filter: var(--grade); }
