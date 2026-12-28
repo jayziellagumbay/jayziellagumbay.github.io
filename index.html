@@ -50,6 +50,14 @@
         </div>
         <figure class="hero-photo">
           <img src="assets/images/hero-residence.webp" srcset="assets/images/hero-residence-sm.webp 900w, assets/images/hero-residence.webp 1672w" sizes="(max-width: 1000px) 100vw, 50vw" width="1672" height="941" alt="Illustrative image of a contemporary two-storey residence" fetchpriority="high">
+          <div class="hud" aria-hidden="true">
+            <i class="hud-grid"></i><i class="hud-scan"></i>
+            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            <svg class="hud-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M28 70L47 56H66L80 37" vector-effect="non-scaling-stroke"/></svg>
+            <span class="node n1"><b></b><em>Delivery tracked</em></span>
+            <span class="node n2"><b></b><em>Trade follow-up</em></span>
+            <span class="node n3"><b></b><em>Report drafted</em></span>
+          </div>
           <figcaption>Followed up.<br>Recorded.<br>Under control.</figcaption>
         </figure>
     </section>
@@ -80,7 +88,7 @@
       </div>
     </section>
 
-    <ul class="pillars" aria-label="Core support areas"><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V14h14v26M22 40V6h18v34M4 40h40M13 20h4M13 27h4M28 13h6M28 20h6M28 27h6"/></svg><span>Project coordination</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14l18-8 18 8v20l-18 8-18-8zM6 14l18 8 18-8M24 22v20M15 10l18 8v8"/></svg><span>Procurement support</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 32a16 16 0 0132 0M5 32h38v5H5zM20 17v-6h8v6M16 20l3 12M32 20l-3 12"/></svg><span>Workforce records</span></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h19l9 9v29H11zM30 5v9h9M18 34v-7M24 34V22M30 34v-4"/></svg><span>Project reporting</span></li></ul>
+    <ul class="pillars" aria-label="Core support areas"><li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle class="p" cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="12" cy="21" r="1.8"/><path class="d" pathLength="1" d="M6.500 6.500l3.300 3.300M17.500 6.500l-3.300 3.300M12 15v4"/></svg><span>Project coordination</span></li><li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="u"><path d="M12 2l8 4.500v9L12 20l-8-4.500v-9z"/><path d="M4 6.500l8 4.500 8-4.500M12 11v9"/></g><path class="d" pathLength="1" d="M6 22h12"/></svg><span>Procurement support</span></li><li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="s" d="M12 12V6.500"/><path d="M12 12h4"/><circle class="p" cx="12" cy="12" r="1"/></svg><span>Workforce records</span></li><li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H3z"/><path d="M8 21h8M12 17v4"/><path class="d" pathLength="1" d="M7 13l3-4 3 2 4-4"/></svg><span>Project reporting</span></li></ul>
 
     <section class="section" id="problems" aria-labelledby="problems-title">
       <div class="wrap">
@@ -95,11 +103,11 @@
           <li><h3>Admin eats your evenings.</h3><p>I take the logging, chasing and filing. You keep the decisions.</p><a href="assets/samples/issues-and-actions-register.pdf" data-preview="issues-and-actions-register">See the record<span class="sr-only">: Admin eats your evenings.</span></a></li>
         </ul>
         <ol class="flow" aria-label="How each item is handled">
-          <li><b>Capture</b><span>Calls, emails and site updates</span></li>
-          <li><b>Log</b><span>One record with an owner and date</span></li>
-          <li><b>Follow up</b><span>Before it is due</span></li>
-          <li><b>Confirm</b><span>Written evidence, then file it</span></li>
-          <li><b>Report</b><span>You see the exceptions</span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3z"/><path d="M3 13h5l1.5 3h5L16 13h5"/><path class="u" d="M12 2v8M9 7l3 3 3-3"/></svg><b>Capture</b><span>Calls, emails and site updates</span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6z"/><path class="d" pathLength="1" d="M9 8h6"/><path class="d" pathLength="1" d="M9 12h6"/><path class="d" pathLength="1" d="M9 16h4"/></svg><b>Log</b><span>One record with an owner and date</span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="s"><path d="M19 9a8 8 0 0 0-14-2M5 3v4h4"/><path d="M5 15a8 8 0 0 0 14 2M19 21v-4h-4"/></g><circle class="p" cx="12" cy="12" r="1.6"/></svg><b>Follow up</b><span>Before it is due</span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8.500-8 10-4.500-1.500-8-5-8-10V6z"/><path class="d" pathLength="1" d="M8 12l3 3 5-6"/></svg><b>Confirm</b><span>Written evidence, then file it</span></li>
+          <li><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path class="u" d="M7 17v-4M12 17V9M17 17v-7"/><path class="d" pathLength="1" d="M6 10l5-5 3 3 6-5"/></svg><b>Report</b><span>You see the exceptions</span></li>
         </ol>
       </div>
     </section>
@@ -111,7 +119,7 @@
         <p class="intro">Open any service to see the tasks, what you receive and why it helps.</p>
         <div class="services">
           <details class="service">
-            <summary><span class="num">01</span><span><b>Project coordination</b><small>Keep the open items visible and moving.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle class="p" cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="12" cy="21" r="1.8"/><path class="d" pathLength="1" d="M6.500 6.500l3.300 3.300M17.500 6.500l-3.300 3.300M12 15v4"/></svg><small>01</small></span><span><b>Project coordination</b><small>Keep the open items visible and moving.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I maintain the status tracker and action list, and follow up owners before due dates.</p>
               <h3>Tasks I handle</h3><ul><li>Status and action updates</li><li>Meeting notes and actions</li><li>Reminders to the responsible person</li></ul>
@@ -121,7 +129,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">02</span><span><b>Procurement and materials tracking</b><small>Know what is ordered, due and missing.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="u"><path d="M12 2l8 4.500v9L12 20l-8-4.500v-9z"/><path d="M4 6.500l8 4.500 8-4.500M12 11v9"/></g><path class="d" pathLength="1" d="M6 22h12"/></svg><small>02</small></span><span><b>Procurement and materials tracking</b><small>Know what is ordered, due and missing.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I log requests, quotes, purchase orders and deliveries against the programme.</p>
               <h3>Tasks I handle</h3><ul><li>Material request logging</li><li>Quote comparison tables</li><li>Draft purchase orders for your approval</li></ul>
@@ -131,7 +139,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">03</span><span><b>Supplier and subcontractor follow-ups</b><small>Chase the answer and record it.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="u"><path d="M21 3L3 10l7 3 3 7z"/><path d="M10 13L21 3"/></g><path class="d" pathLength="1" d="M3 18h5M5 21h6"/></svg><small>03</small></span><span><b>Supplier and subcontractor follow-ups</b><small>Chase the answer and record it.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I send follow-ups by email or message, log replies and escalate silence.</p>
               <h3>Tasks I handle</h3><ul><li>Delivery confirmations</li><li>Booking and availability requests</li><li>Escalation to you or your supervisor</li></ul>
@@ -141,7 +149,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">04</span><span><b>Construction documentation</b><small>A project file you can search.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l4 4v11H8z"/><path d="M16 3v4h4"/><path d="M4 7v14h11"/><path class="d" pathLength="1" d="M11 10h6M11 14h6"/></svg><small>04</small></span><span><b>Construction documentation</b><small>A project file you can search.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I name, file and register documents and keep superseded versions out of the way.</p>
               <h3>Tasks I handle</h3><ul><li>File naming and folders</li><li>Document register</li><li>Close-out pack collection</li></ul>
@@ -151,7 +159,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">05</span><span><b>Workforce and timesheet administration</b><small>Clean records before payroll.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="s" d="M12 12V6.500"/><path d="M12 12h4"/><circle class="p" cx="12" cy="12" r="1"/></svg><small>05</small></span><span><b>Workforce and timesheet administration</b><small>Clean records before payroll.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I compile attendance and hours from your site records and flag gaps for the supervisor.</p>
               <h3>Tasks I handle</h3><ul><li>Attendance logging</li><li>Weekly timesheet summary</li><li>Missing-entry and sign-off queries</li></ul>
@@ -161,7 +169,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">06</span><span><b>Project reporting</b><small>Updates you can read in two minutes.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H3z"/><path d="M8 21h8M12 17v4"/><path class="d" pathLength="1" d="M7 13l3-4 3 2 4-4"/></svg><small>06</small></span><span><b>Project reporting</b><small>Updates you can read in two minutes.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I turn site updates and records into draft reports for you to approve.</p>
               <h3>Tasks I handle</h3><ul><li>Weekly summaries</li><li>Progress reports</li><li>Client update drafts</li></ul>
@@ -171,7 +179,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">07</span><span><b>Scheduling and task coordination</b><small>Dates, owners, dependencies.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/><circle class="p" cx="8.5" cy="14" r="1.1"/><circle class="p" cx="12" cy="14" r="1.1"/><circle class="p" cx="15.5" cy="14" r="1.1"/><path class="d" pathLength="1" d="M8 18h8"/></svg><small>07</small></span><span><b>Scheduling and task coordination</b><small>Dates, owners, dependencies.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I keep your programme current from confirmed information and point out clashes.</p>
               <h3>Tasks I handle</h3><ul><li>Calendar and booking requests</li><li>Look-ahead task lists</li><li>Dependency reminders</li></ul>
@@ -181,7 +189,7 @@
             </div>
           </details>
           <details class="service">
-            <summary><span class="num">08</span><span><b>General business administration</b><small>The office work that piles up.</small></span></summary>
+            <summary><span class="svc-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="s"><circle cx="12" cy="12" r="6"/><path d="M12 2.500V6M12 18v3.500M2.500 12H6M18 12h3.500M5.300 5.300l2.500 2.500M16.200 16.200l2.500 2.500M18.700 5.300l-2.500 2.500M7.800 16.200l-2.500 2.500"/></g><circle class="p" cx="12" cy="12" r="2"/></svg><small>08</small></span><span><b>General business administration</b><small>The office work that piles up.</small></span></summary>
             <div class="service-body">
               <h3>What I do</h3><p>I handle agreed routine tasks around your projects.</p>
               <h3>Tasks I handle</h3><ul><li>Inbox sorting and drafts</li><li>Meeting scheduling</li><li>Data entry and record updates</li></ul>
@@ -211,112 +219,112 @@
         <p class="sr-only" id="filter-status" role="status"></p>
         <ul class="gallery" id="gallery">
           <li class="sample" data-cat="coordination">
-            <a class="thumb" href="assets/samples/project-status-tracker.pdf" data-preview="project-status-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/project-status-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/project-status-tracker.pdf" data-preview="project-status-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/project-status-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Project Status Tracker</h3>
             <p>Shows every workstream, its status and the next checkpoint.</p>
             <p class="problem"><b>Solves:</b> You should not have to ring the site to learn where the job stands.</p>
             <p class="links"><a href="assets/samples/project-status-tracker.pdf" data-preview="project-status-tracker" data-title="Project Status Tracker">Preview<span class="sr-only"> Project Status Tracker</span></a><a href="assets/samples/project-status-tracker.pdf" download>PDF<span class="sr-only"> of Project Status Tracker</span></a><a href="assets/samples/project-status-tracker.csv" download>CSV<span class="sr-only"> of Project Status Tracker</span></a></p>
           </li>
           <li class="sample" data-cat="procurement">
-            <a class="thumb" href="assets/samples/supplier-follow-up-register.pdf" data-preview="supplier-follow-up-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/supplier-follow-up-register-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/supplier-follow-up-register.pdf" data-preview="supplier-follow-up-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/supplier-follow-up-register-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Supplier Follow-up Register</h3>
             <p>Lists what each supplier owes you and when they get chased next.</p>
             <p class="problem"><b>Solves:</b> Follow-ups that live in someone&#x27;s head get dropped.</p>
             <p class="links"><a href="assets/samples/supplier-follow-up-register.pdf" data-preview="supplier-follow-up-register" data-title="Supplier Follow-up Register">Preview<span class="sr-only"> Supplier Follow-up Register</span></a><a href="assets/samples/supplier-follow-up-register.pdf" download>PDF<span class="sr-only"> of Supplier Follow-up Register</span></a><a href="assets/samples/supplier-follow-up-register.csv" download>CSV<span class="sr-only"> of Supplier Follow-up Register</span></a></p>
           </li>
           <li class="sample" data-cat="procurement">
-            <a class="thumb" href="assets/samples/materials-delivery-log.pdf" data-preview="materials-delivery-log" tabindex="-1" aria-hidden="true"><img src="assets/previews/materials-delivery-log-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/materials-delivery-log.pdf" data-preview="materials-delivery-log" tabindex="-1" aria-hidden="true"><img src="assets/previews/materials-delivery-log-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Materials and Delivery Log</h3>
             <p>Records due dates, receipts and the evidence behind each delivery.</p>
             <p class="problem"><b>Solves:</b> Crews booked for material that has not arrived.</p>
             <p class="links"><a href="assets/samples/materials-delivery-log.pdf" data-preview="materials-delivery-log" data-title="Materials and Delivery Log">Preview<span class="sr-only"> Materials and Delivery Log</span></a><a href="assets/samples/materials-delivery-log.pdf" download>PDF<span class="sr-only"> of Materials and Delivery Log</span></a><a href="assets/samples/materials-delivery-log.csv" download>CSV<span class="sr-only"> of Materials and Delivery Log</span></a></p>
           </li>
           <li class="sample" data-cat="reporting">
-            <a class="thumb" href="assets/samples/weekly-project-summary.pdf" data-preview="weekly-project-summary" tabindex="-1" aria-hidden="true"><img src="assets/previews/weekly-project-summary-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/weekly-project-summary.pdf" data-preview="weekly-project-summary" tabindex="-1" aria-hidden="true"><img src="assets/previews/weekly-project-summary-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Weekly Project Summary</h3>
             <p>One page: done, now, next, watch and priorities.</p>
             <p class="problem"><b>Solves:</b> Too much detail, not enough of what matters.</p>
             <p class="links"><a href="assets/samples/weekly-project-summary.pdf" data-preview="weekly-project-summary" data-title="Weekly Project Summary">Preview<span class="sr-only"> Weekly Project Summary</span></a><a href="assets/samples/weekly-project-summary.pdf" download>PDF<span class="sr-only"> of Weekly Project Summary</span></a><a href="assets/samples/weekly-project-summary.csv" download>CSV<span class="sr-only"> of Weekly Project Summary</span></a></p>
           </li>
           <li class="sample" data-cat="procurement">
-            <a class="thumb" href="assets/samples/procurement-tracker.pdf" data-preview="procurement-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/procurement-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/procurement-tracker.pdf" data-preview="procurement-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/procurement-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Procurement Tracker</h3>
             <p>Tracks what is ordered, what is not, and compares quotes.</p>
             <p class="problem"><b>Solves:</b> Long lead items noticed too late.</p>
             <p class="links"><a href="assets/samples/procurement-tracker.pdf" data-preview="procurement-tracker" data-title="Procurement Tracker">Preview<span class="sr-only"> Procurement Tracker</span></a><a href="assets/samples/procurement-tracker.pdf" download>PDF<span class="sr-only"> of Procurement Tracker</span></a><a href="assets/samples/procurement-tracker.csv" download>CSV<span class="sr-only"> of Procurement Tracker</span></a></p>
           </li>
           <li class="sample" data-cat="procurement">
-            <a class="thumb" href="assets/samples/purchase-order-tracker.pdf" data-preview="purchase-order-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/purchase-order-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/purchase-order-tracker.pdf" data-preview="purchase-order-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/purchase-order-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Purchase Order Tracking Sheet</h3>
             <p>Totals issued orders with GST and delivery status.</p>
             <p class="problem"><b>Solves:</b> Losing sight of what has been committed.</p>
             <p class="links"><a href="assets/samples/purchase-order-tracker.pdf" data-preview="purchase-order-tracker" data-title="Purchase Order Tracking Sheet">Preview<span class="sr-only"> Purchase Order Tracking Sheet</span></a><a href="assets/samples/purchase-order-tracker.pdf" download>PDF<span class="sr-only"> of Purchase Order Tracking Sheet</span></a><a href="assets/samples/purchase-order-tracker.csv" download>CSV<span class="sr-only"> of Purchase Order Tracking Sheet</span></a></p>
           </li>
           <li class="sample" data-cat="workforce">
-            <a class="thumb" href="assets/samples/daily-attendance-sheet.pdf" data-preview="daily-attendance-sheet" tabindex="-1" aria-hidden="true"><img src="assets/previews/daily-attendance-sheet-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/daily-attendance-sheet.pdf" data-preview="daily-attendance-sheet" tabindex="-1" aria-hidden="true"><img src="assets/previews/daily-attendance-sheet-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Daily Workforce Attendance</h3>
             <p>Who was on site, their task and sign-in times.</p>
             <p class="problem"><b>Solves:</b> No reliable record of who did what, and when.</p>
             <p class="links"><a href="assets/samples/daily-attendance-sheet.pdf" data-preview="daily-attendance-sheet" data-title="Daily Workforce Attendance">Preview<span class="sr-only"> Daily Workforce Attendance</span></a><a href="assets/samples/daily-attendance-sheet.pdf" download>PDF<span class="sr-only"> of Daily Workforce Attendance</span></a><a href="assets/samples/daily-attendance-sheet.csv" download>CSV<span class="sr-only"> of Daily Workforce Attendance</span></a></p>
           </li>
           <li class="sample" data-cat="workforce">
-            <a class="thumb" href="assets/samples/timesheet-summary.pdf" data-preview="timesheet-summary" tabindex="-1" aria-hidden="true"><img src="assets/previews/timesheet-summary-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/timesheet-summary.pdf" data-preview="timesheet-summary" tabindex="-1" aria-hidden="true"><img src="assets/previews/timesheet-summary-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Timesheet Summary</h3>
             <p>Weekly hours by worker, with exceptions flagged before payroll.</p>
             <p class="problem"><b>Solves:</b> Payroll queries discovered after payday.</p>
             <p class="links"><a href="assets/samples/timesheet-summary.pdf" data-preview="timesheet-summary" data-title="Timesheet Summary">Preview<span class="sr-only"> Timesheet Summary</span></a><a href="assets/samples/timesheet-summary.pdf" download>PDF<span class="sr-only"> of Timesheet Summary</span></a><a href="assets/samples/timesheet-summary.csv" download>CSV<span class="sr-only"> of Timesheet Summary</span></a></p>
           </li>
           <li class="sample" data-cat="coordination">
-            <a class="thumb" href="assets/samples/subcontractor-coordination-tracker.pdf" data-preview="subcontractor-coordination-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/subcontractor-coordination-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/subcontractor-coordination-tracker.pdf" data-preview="subcontractor-coordination-tracker" tabindex="-1" aria-hidden="true"><img src="assets/previews/subcontractor-coordination-tracker-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Subcontractor Coordination</h3>
             <p>What each trade needs before starting and the next contact date.</p>
             <p class="problem"><b>Solves:</b> A trade turns up to a site that is not ready.</p>
             <p class="links"><a href="assets/samples/subcontractor-coordination-tracker.pdf" data-preview="subcontractor-coordination-tracker" data-title="Subcontractor Coordination">Preview<span class="sr-only"> Subcontractor Coordination</span></a><a href="assets/samples/subcontractor-coordination-tracker.pdf" download>PDF<span class="sr-only"> of Subcontractor Coordination</span></a><a href="assets/samples/subcontractor-coordination-tracker.csv" download>CSV<span class="sr-only"> of Subcontractor Coordination</span></a></p>
           </li>
           <li class="sample" data-cat="reporting">
-            <a class="thumb" href="assets/samples/construction-progress-report.pdf" data-preview="construction-progress-report" tabindex="-1" aria-hidden="true"><img src="assets/previews/construction-progress-report-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/construction-progress-report.pdf" data-preview="construction-progress-report" tabindex="-1" aria-hidden="true"><img src="assets/previews/construction-progress-report-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Construction Progress Report</h3>
             <p>Status by area, plus the decisions waiting on you.</p>
             <p class="problem"><b>Solves:</b> Decisions stall because nobody has framed them.</p>
             <p class="links"><a href="assets/samples/construction-progress-report.pdf" data-preview="construction-progress-report" data-title="Construction Progress Report">Preview<span class="sr-only"> Construction Progress Report</span></a><a href="assets/samples/construction-progress-report.pdf" download>PDF<span class="sr-only"> of Construction Progress Report</span></a><a href="assets/samples/construction-progress-report.csv" download>CSV<span class="sr-only"> of Construction Progress Report</span></a></p>
           </li>
           <li class="sample" data-cat="coordination">
-            <a class="thumb" href="assets/samples/project-schedule.pdf" data-preview="project-schedule" tabindex="-1" aria-hidden="true"><img src="assets/previews/project-schedule-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/project-schedule.pdf" data-preview="project-schedule" tabindex="-1" aria-hidden="true"><img src="assets/previews/project-schedule-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Project Schedule</h3>
             <p>Dates, owners and dependencies for the whole job.</p>
             <p class="problem"><b>Solves:</b> One slipped task quietly moves five others.</p>
             <p class="links"><a href="assets/samples/project-schedule.pdf" data-preview="project-schedule" data-title="Project Schedule">Preview<span class="sr-only"> Project Schedule</span></a><a href="assets/samples/project-schedule.pdf" download>PDF<span class="sr-only"> of Project Schedule</span></a><a href="assets/samples/project-schedule.csv" download>CSV<span class="sr-only"> of Project Schedule</span></a></p>
           </li>
           <li class="sample" data-cat="coordination">
-            <a class="thumb" href="assets/samples/issues-and-actions-register.pdf" data-preview="issues-and-actions-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/issues-and-actions-register-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/issues-and-actions-register.pdf" data-preview="issues-and-actions-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/issues-and-actions-register-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Issues and Actions Register</h3>
             <p>Every open item with an owner, due date and priority.</p>
             <p class="problem"><b>Solves:</b> Items raised on site and never closed.</p>
             <p class="links"><a href="assets/samples/issues-and-actions-register.pdf" data-preview="issues-and-actions-register" data-title="Issues and Actions Register">Preview<span class="sr-only"> Issues and Actions Register</span></a><a href="assets/samples/issues-and-actions-register.pdf" download>PDF<span class="sr-only"> of Issues and Actions Register</span></a><a href="assets/samples/issues-and-actions-register.csv" download>CSV<span class="sr-only"> of Issues and Actions Register</span></a></p>
           </li>
           <li class="sample" data-cat="documentation">
-            <a class="thumb" href="assets/samples/meeting-minutes.pdf" data-preview="meeting-minutes" tabindex="-1" aria-hidden="true"><img src="assets/previews/meeting-minutes-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/meeting-minutes.pdf" data-preview="meeting-minutes" tabindex="-1" aria-hidden="true"><img src="assets/previews/meeting-minutes-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Meeting Minutes</h3>
             <p>Discussion, outcome and the action each one created.</p>
             <p class="problem"><b>Solves:</b> Two people remember the same meeting differently.</p>
             <p class="links"><a href="assets/samples/meeting-minutes.pdf" data-preview="meeting-minutes" data-title="Meeting Minutes">Preview<span class="sr-only"> Meeting Minutes</span></a><a href="assets/samples/meeting-minutes.pdf" download>PDF<span class="sr-only"> of Meeting Minutes</span></a><a href="assets/samples/meeting-minutes.csv" download>CSV<span class="sr-only"> of Meeting Minutes</span></a></p>
           </li>
           <li class="sample" data-cat="documentation">
-            <a class="thumb" href="assets/samples/follow-up-and-client-emails.pdf" data-preview="follow-up-and-client-emails" tabindex="-1" aria-hidden="true"><img src="assets/previews/follow-up-and-client-emails-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/follow-up-and-client-emails.pdf" data-preview="follow-up-and-client-emails" tabindex="-1" aria-hidden="true"><img src="assets/previews/follow-up-and-client-emails-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Supplier and Client Email Drafts</h3>
             <p>Clear written follow-ups; client wording held for approval.</p>
             <p class="problem"><b>Solves:</b> Vague messages, or promises sent too early.</p>
             <p class="links"><a href="assets/samples/follow-up-and-client-emails.pdf" data-preview="follow-up-and-client-emails" data-title="Supplier and Client Email Drafts">Preview<span class="sr-only"> Supplier and Client Email Drafts</span></a><a href="assets/samples/follow-up-and-client-emails.pdf" download>PDF<span class="sr-only"> of Supplier and Client Email Drafts</span></a><a href="assets/samples/follow-up-and-client-emails.csv" download>CSV<span class="sr-only"> of Supplier and Client Email Drafts</span></a></p>
           </li>
           <li class="sample" data-cat="documentation">
-            <a class="thumb" href="assets/samples/document-register.pdf" data-preview="document-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/document-register-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/document-register.pdf" data-preview="document-register" tabindex="-1" aria-hidden="true"><img src="assets/previews/document-register-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Construction Document Register</h3>
             <p>One current revision of each document and where it sits.</p>
             <p class="problem"><b>Solves:</b> Someone builds from, or prices from, an old version.</p>
             <p class="links"><a href="assets/samples/document-register.pdf" data-preview="document-register" data-title="Construction Document Register">Preview<span class="sr-only"> Construction Document Register</span></a><a href="assets/samples/document-register.pdf" download>PDF<span class="sr-only"> of Construction Document Register</span></a><a href="assets/samples/document-register.csv" download>CSV<span class="sr-only"> of Construction Document Register</span></a></p>
           </li>
           <li class="sample" data-cat="documentation">
-            <a class="thumb" href="assets/samples/administrative-handover-checklist.pdf" data-preview="administrative-handover-checklist" tabindex="-1" aria-hidden="true"><img src="assets/previews/administrative-handover-checklist-thumb.webp" width="640" height="452" alt="" loading="lazy"></a>
+            <a class="thumb" href="assets/samples/administrative-handover-checklist.pdf" data-preview="administrative-handover-checklist" tabindex="-1" aria-hidden="true"><img src="assets/previews/administrative-handover-checklist-thumb.webp" width="640" height="452" alt="" loading="lazy"><i class="scan"></i><i class="corner tl"></i><i class="corner br"></i></a>
             <h3>Handover Checklist</h3>
             <p>The close-out pack, item by item.</p>
             <p class="problem"><b>Solves:</b> Weeks spent hunting for dockets and warranties at the end.</p>
@@ -335,7 +343,11 @@
             <h2 id="project-title">One renovation, <em>from setup to handover.</em></h2>
             <p class="intro">Carter Build &amp; Renovate is renovating the Anderson family home in Brisbane over 16 weeks. Both are invented. This shows how I would run the administration, not work done for a paying client.</p>
           </div>
-          <picture><source media="(max-width: 700px)" srcset="assets/images/anderson-renovation-sm.webp"><img src="assets/images/anderson-renovation.webp" width="1024" height="1536" alt="Illustrative image of a renovated brick and timber family home" loading="lazy"></picture>
+          <div class="flipper">
+            <figure class="face f1"><img src="assets/images/materials-detail-sm.webp" width="640" height="960" alt="Illustrative image of a home extension being framed, with plans on a table" loading="lazy"><figcaption>01 · Framing</figcaption></figure>
+            <figure class="face f2"><img src="assets/images/documentation-cover-sm.webp" width="640" height="960" alt="Illustrative image of a renovation interior during fit-out" loading="lazy"><figcaption>02 · Fit-out</figcaption></figure>
+            <figure class="face f3"><img src="assets/images/anderson-renovation-sm.webp" width="640" height="960" alt="Illustrative image of a renovated brick and timber family home" loading="lazy"><figcaption>03 · Finished</figcaption></figure>
+          </div>
         </div>
         <div class="stages">
           <details class="stage" name="stage" open>
@@ -400,10 +412,10 @@
 
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="wrap about-grid">
-        <img class="portrait" src="assets/images/jayziel.webp" width="720" height="838" alt="Jayziel Lagumbay" loading="lazy">
+        <img class="portrait" src="assets/images/jayziel-cutout.webp" width="868" height="1022" alt="Jayziel Lagumbay" loading="lazy">
         <div>
           <p class="eyebrow">About me</p>
-          <h2 id="about-title">A missed follow-up affects <em>more than one task.</em></h2>
+          <h2 id="about-title">A missed <span class="nowrap">follow-up</span> affects <em>more than one task.</em></h2>
           <p>I'm Jayziel. As a Project Coordinator and Administrator, I worked between the site and the office: the people doing the work, and the records and purchases behind them.</p>
           <ul class="facts">
             <li><b>20+ workers</b><span>Coordinated daily work assignments</span></li>
@@ -422,21 +434,20 @@
         <p class="eyebrow">Tools and working capabilities</p>
         <h2 id="cap-title">How I <em>work with you.</em></h2>
         <div class="cap-grid">
-          <div><h3>Working capabilities</h3><ul><li>Trackers, registers and logs</li><li>Supplier and client email drafting</li><li>Attendance and timesheet summaries</li><li>Meeting notes and action follow-up</li><li>Document filing and version records</li></ul></div>
-          <div><h3>Your software</h3><p id="tools-note">Tell me what your business runs on. I'll say plainly which parts I have used and which I would need to learn.</p><ul id="tools-list" hidden></ul></div>
-          <div><h3>A sensible first step</h3><p>Start with one workflow, such as supplier follow-ups or delivery tracking. Agree the format, update times and what needs your approval. Widen it once it works.</p><p id="hours-detail" hidden></p></div>
+          <div><span class="cap-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v11H5zM2 19h20"/><path class="d" pathLength="1" d="M9 9l-2 2 2 2M15 9l2 2-2 2"/><circle class="p" cx="12" cy="11" r="1"/></svg></span><h3>Working capabilities</h3><ul><li><span class="chip"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 10h18M9 5v14"/><path class="d" pathLength="1" d="M12 13h6M12 16h4"/></svg></span>Trackers, registers and logs</li><li><span class="chip"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path class="d" pathLength="1" d="M3 7l9 7 9-7"/></svg></span>Supplier and client email drafting</li><li><span class="chip"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="s" d="M12 12V6.500"/><path d="M12 12h4"/><circle class="p" cx="12" cy="12" r="1"/></svg></span>Attendance and timesheet summaries</li><li><span class="chip"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5z"/><path class="d" pathLength="1" d="M8 8l1.500 1.500L12 7M8 14l1.500 1.500L12 13"/><path d="M14 9h2M14 15h2"/></svg></span>Meeting notes and action follow-up</li><li><span class="chip"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h7l2 3h9v11H3z"/><path class="u" d="M12 12v5M9.500 14.500L12 12l2.500 2.500"/></svg></span>Document filing and version records</li></ul></div>
+          <div><span class="cap-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="s"><circle cx="12" cy="12" r="6"/><path d="M12 2.500V6M12 18v3.500M2.500 12H6M18 12h3.500M5.300 5.300l2.500 2.500M16.200 16.200l2.500 2.500M18.700 5.300l-2.500 2.500M7.800 16.200l-2.500 2.500"/></g><circle class="p" cx="12" cy="12" r="2"/></svg></span><h3>Your software</h3><p id="tools-note">Tell me what your business runs on. I'll say plainly which parts I have used and which I would need to learn.</p><ul id="tools-list" hidden></ul></div>
+          <div><span class="cap-icon"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><g class="u"><path d="M12 2c4 3 5 7 4 12H8c-1-5 0-9 4-12z"/><circle cx="12" cy="8" r="1.6"/><path d="M8 11l-3 4v3l3-2M16 11l3 4v3l-3-2"/></g><path class="d" pathLength="1" d="M10 18v3M14 18v3"/></svg></span><h3>A sensible first step</h3><p>Start with one workflow, such as supplier follow-ups or delivery tracking. Agree the format, update times and what needs your approval. Widen it once it works.</p><p id="hours-detail" hidden></p></div>
         </div>
       </div>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <svg class="wire" viewBox="0 0 420 220" aria-hidden="true"><path pathLength="1" d="M10 205H410M50 205V85L210 35L370 75V205M210 35V205M50 125L210 90L370 120M50 165L210 150L370 165M90 205V73M130 205V60M170 205V48M250 205V45M290 205V55M330 205V65M30 75L210 20L390 62"/></svg>
+        <svg class="wire" viewBox="0 0 420 220" aria-hidden="true"><path class="base" d="M10 205H410M50 205V85L210 35L370 75V205M210 35V205M50 125L210 90L370 120M50 165L210 150L370 165M90 205V73M130 205V60M170 205V48M250 205V45M290 205V55M330 205V65M30 75L210 20L390 62"/><path class="build" pathLength="1" d="M10 205H410M50 205V85L210 35L370 75V205M210 35V205M50 125L210 90L370 120M50 165L210 150L370 165M90 205V73M130 205V60M170 205V48M250 205V45M290 205V55M330 205V65M30 75L210 20L390 62"/><path class="flowline" pathLength="1" d="M10 205H50V85L210 35L370 75V205H410"/><path class="flowline two" pathLength="1" d="M50 165L210 150L370 165"/><circle class="pt" style="--i:0" cx="50" cy="85" r="3.500"/><circle class="pt" style="--i:1" cx="130" cy="60" r="3.500"/><circle class="pt" style="--i:2" cx="210" cy="35" r="3.500"/><circle class="pt" style="--i:3" cx="290" cy="55" r="3.500"/><circle class="pt" style="--i:4" cx="370" cy="75" r="3.500"/><circle class="pt" style="--i:5" cx="210" cy="120" r="3.500"/><circle class="pt" style="--i:6" cx="90" cy="161" r="3.500"/><circle class="pt" style="--i:7" cx="330" cy="161" r="3.500"/><path class="sweep" d="M30 0H390"/></svg>
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">What keeps slipping <em>on your jobs?</em></h2>
         <p class="intro">Bring one example to a short call: a late delivery, a messy job folder, timesheets that never add up. We'll work out whether I can take it on.</p>
-        <div class="actions"><a class="btn btn-primary" href="https://calendar.app.google/2Nz3pDH2WWtfK7D1A" target="_blank" rel="noopener noreferrer">Book a conversation</a><a class="btn btn-ghost" href="mailto:jayziellagumbay@gmail.com?subject=Project%20support%20enquiry">Email me</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/jayziel-lagumbay/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-        <p class="email-line">jayziellagumbay@gmail.com <button type="button" id="copy-email" data-email="jayziellagumbay@gmail.com">Copy address</button><span role="status" id="copy-status"></span></p>
+        <div class="actions"><a class="btn btn-primary" href="https://calendar.app.google/2Nz3pDH2WWtfK7D1A" target="_blank" rel="noopener noreferrer">Book a conversation</a><a class="btn btn-ghost btn-icon" href="mailto:jayziellagumbay@gmail.com?subject=Project%20support%20enquiry" aria-label="Email me" title="Email me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></a><a class="btn btn-ghost btn-icon" href="https://www.linkedin.com/in/jayziel-lagumbay/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v12H4zM6 3.200a2.300 2.300 0 1 1 0 4.600 2.300 2.300 0 0 1 0-4.600zM10 9h3.800v1.700c.6-1 2-2 4-2 3.300 0 4.200 2.100 4.200 5V21h-4v-6.500c0-1.500-.3-2.700-1.900-2.700-1.700 0-2.100 1.200-2.100 2.800V21h-4z"/></svg></a></div>
       </div>
     </section>
   </main>
