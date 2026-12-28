@@ -105,17 +105,6 @@
     });
   }
 
-  /* Copy email */
-  var copy = $('#copy-email');
-  copy.addEventListener('click', function () {
-    var done = function (msg) { $('#copy-status').textContent = ' ' + msg; };
-    if (!navigator.clipboard) return done('Select the address to copy it.');
-    navigator.clipboard.writeText(copy.dataset.email).then(
-      function () { done('Copied.'); },
-      function () { done('Select the address to copy it.'); }
-    );
-  });
-
   /* Scroll progress and header shadow */
   var header = $('.site-header'), bar = $('.progress');
   function onScroll() {
